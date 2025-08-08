@@ -12,10 +12,10 @@ public class Main {
     array.insert(60);
     array.insertAt(55, 5);
 
-//    var deleteItem = array.removeAt(1);
+    var deleteItem = array.removeAt(1);
 
     ArrayPrinter.print(array);
-//    System.out.println(">>> Deleted item: " + deleteItem);
+    System.out.println(">>> Deleted item: " + deleteItem);
     System.out.println(">>> Index of: " + array.indexOf(50));
     System.out.println(">>> Size: " + array.getSize());
     System.out.println(">>> Get: " + array.get(1));
